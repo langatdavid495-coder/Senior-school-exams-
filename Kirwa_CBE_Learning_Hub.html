@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b73">
+<title>Kirwa CBE Learning Hub | Grades 10–12</title>
+<style>
+:root{--navy:#123b73;--blue:#1769c2;--sky:#eaf3ff;--ink:#18263a;--muted:#64748b;--line:#dce5f0;--bg:#f5f8fc;--green:#13834b;--white:#fff;--shadow:0 12px 35px #15345a12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:11px;padding:11px 15px;font-weight:700}.primary{background:var(--blue);color:#fff}.soft{background:var(--sky);color:var(--navy)}.danger{background:#fff0f0;color:#a32121}.wrap{max-width:1160px;margin:auto;padding:0 18px}.top{background:linear-gradient(115deg,#102f5c,#1769c2);color:#fff;padding:24px 0 28px}.topline{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;gap:12px;align-items:center}.logo{width:46px;height:46px;border-radius:14px;background:#ffffff20;display:grid;place-items:center;font-weight:900;font-size:20px}.brand h1{font-size:21px;margin:0}.brand p{margin:2px 0 0;color:#d8e8ff;font-size:12px}.top h2{font-size:clamp(25px,5vw,39px);line-height:1.1;margin:27px 0 8px;max-width:700px}.top .lead{color:#e0edff;max-width:680px;margin:0}.nav{display:flex;gap:8px;margin-top:19px;flex-wrap:wrap}.nav button{background:#ffffff18;color:#fff;border:1px solid #ffffff35}.nav button.active{background:#fff;color:var(--navy)}main{padding:24px 0 60px}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow);margin-bottom:18px}.filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.field{display:flex;flex-direction:column;gap:6px}.field label{font-size:12px;font-weight:800;color:#53647b}.field input,.field select,.field textarea{width:100%;padding:11px 12px;border:1px solid #ccd8e6;border-radius:10px;background:#fff;color:var(--ink);min-width:0}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:20px 0 12px}.sectionhead h2{font-size:22px;margin:0}.muted{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}.cardtop{padding:15px 15px 10px;background:linear-gradient(135deg,#eff6ff,#fff)}.tag{display:inline-block;background:#e5f0ff;color:#17539a;padding:4px 8px;border-radius:30px;font-size:11px;font-weight:800}.card h3{margin:9px 0 3px;font-size:17px}.cardbody{padding:0 15px 15px;display:flex;flex-direction:column;gap:10px;flex:1}.meta{display:flex;flex-wrap:wrap;gap:6px;color:var(--muted);font-size:12px}.price{font-weight:900;color:var(--navy);font-size:19px}.actions{display:flex;gap:8px;margin-top:auto;flex-wrap:wrap}.actions button{flex:1}.empty{text-align:center;padding:36px 15px;color:var(--muted);background:#fff;border:1px dashed #c7d5e5;border-radius:16px}.hidden{display:none!important}.adminbox{max-width:760px;margin:auto}.adminrow{display:grid;grid-template-columns:1fr 1fr;gap:12px}.notice{background:#fff8e6;border:1px solid #f0d99c;color:#72520a;padding:12px;border-radius:12px;font-size:13px}.good{background:#eaf8f0;border:1px solid #bfe7ce;color:#17613a;padding:12px;border-radius:12px;font-size:13px}.resource-row{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:12px 0}.resource-row:first-child{border-top:0}.resource-row strong{display:block}.resource-row small{color:var(--muted)}.previewbox{background:#17263a;border-radius:14px;padding:10px;color:#fff}.previewbox iframe{width:100%;height:520px;border:0;background:#fff;border-radius:8px}.foot{padding:25px 0;color:var(--muted);font-size:12px;text-align:center}.spinner{display:none;color:var(--muted);font-size:13px;margin-top:8px}.spinner.show{display:block}.small{font-size:12px}.link{color:var(--blue);font-weight:700;text-decoration:none}.rowbtn{display:flex;gap:8px;flex-wrap:wrap}.hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+@media(max-width:800px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.wrap{padding:0 12px}.top{padding:17px 0 22px}.brand h1{font-size:17px}.top h2{margin-top:22px}.cards{grid-template-columns:1fr}.filters,.adminrow{grid-template-columns:1fr 1fr}.panel{padding:14px}.resource-row{align-items:flex-start;flex-direction:column}.previewbox iframe{height:440px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <div class="topline"><div class="brand"><div class="logo">K</div><div><h1>KIRWA CBE LEARNING HUB</h1><p>Senior School • Grades 10, 11 &amp; 12</p></div></div><span class="tag" style="background:#ffffff20;color:#fff">KENYA CBE</span></div>
+ <h2>Learn. Revise. Prepare. Succeed.</h2><p class="lead">Browse senior-school examinations, revision notes, worksheets and learning materials by grade, subject and term.</p>
+ <div class="nav"><button id="shopTab" class="active" onclick="showTab('shop')">Student Library</button><button id="adminTab" onclick="showTab('admin')">Admin</button></div>
+</div></header>
+<main class="wrap">
+<section id="shopSection">
+ <div class="panel">
+  <div class="sectionhead" style="margin-top:0"><div><h2>Browse learning resources</h2><div class="muted small">Choose a grade, subject, term and resource type.</div></div><span class="tag">Free 2-page preview</span></div>
+  <div class="filters">
+   <div class="field"><label for="gradeFilter">GRADE</label><select id="gradeFilter"><option value="">All grades</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option></select></div>
+   <div class="field"><label for="subjectFilter">SUBJECT</label><select id="subjectFilter"><option value="">All subjects</option></select></div>
+   <div class="field"><label for="termFilter">TERM</label><select id="termFilter"><option value="">All terms</option><option>Term 1</option><option>Term 2</option><option>Term 3</option></select></div>
+   <div class="field"><label for="typeFilter">RESOURCE TYPE</label><select id="typeFilter"><option value="">All resources</option><option>Examination</option><option>Notes</option><option>Marking Scheme</option><option>Worksheet</option><option>Assignment</option><option>Other</option></select></div>
+  </div>
+ </div>
+ <div class="sectionhead"><div><h2>Available resources</h2><div class="muted small" id="resultCount">Loading published resources…</div></div></div>
+ <div id="resourceCards" class="cards"></div>
+ <div id="emptyState" class="empty hidden">No resources match these filters yet. Please check again later.</div>
+</section>
+
+<section id="adminSection" class="hidden">
+ <div class="adminbox">
+  <div class="panel">
+   <div class="sectionhead" style="margin-top:0"><div><h2>Secure administrator access</h2><p class="muted small">Only an account approved in your Firebase project can manage uploads.</p></div><span class="tag">Firebase protected</span></div>
+   <div id="loginBox">
+    <div class="notice">For security, do not share your password, SMS codes or Firebase credentials. Admin access is controlled by your Firebase account and an administrator approval record—not by hiding this page.</div>
+    <div class="field" style="margin-top:14px"><label>ADMIN EMAIL</label><input id="adminEmail" type="email" autocomplete="username" placeholder="Your Firebase admin email"></div>
+    <div class="field" style="margin-top:10px"><label>PASSWORD</label><input id="adminPassword" type="password" autocomplete="current-password" placeholder="Your strong password"></div>
+    <button class="primary" style="margin-top:13px;width:100%" onclick="adminLogin()">Sign in securely</button>
+    <div id="loginStatus" class="spinner"></div>
+   </div>
+   <div id="adminArea" class="hidden">
+    <div class="good">Signed in. You can upload and manage resources. Full original PDFs are stored in a protected Firebase Storage folder.</div>
+    <div class="rowbtn" style="margin-top:12px"><button class="soft" onclick="adminLogout()">Sign out</button><span id="adminIdentity" class="muted small" style="align-self:center"></span></div>
+    <hr class="hr">
+    <h3>Upload a resource</h3>
+    <form id="uploadForm">
+     <div class="adminrow">
+      <div class="field"><label>GRADE</label><select id="upGrade" required><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option></select></div>
+      <div class="field"><label>SUBJECT</label><input id="upSubject" required placeholder="e.g. Biology"></div>
+      <div class="field"><label>TERM</label><select id="upTerm" required><option>Term 1</option><option>Term 2</option><option>Term 3</option></select></div>
+      <div class="field"><label>RESOURCE TYPE</label><select id="upType" required><option>Examination</option><option>Notes</option><option>Marking Scheme</option><option>Worksheet</option><option>Assignment</option><option>Other</option></select></div>
+     </div>
+     <div class="field" style="margin-top:11px"><label>RESOURCE TITLE</label><input id="upTitle" required placeholder="e.g. Grade 10 Biology Term 1 Revision Notes"></div>
+     <div class="adminrow" style="margin-top:11px">
+      <div class="field"><label>PRICE (KES)</label><input id="upPrice" type="number" min="0" step="1" value="0" required></div>
+      <div class="field"><label>OPTIONAL TOPIC / DESCRIPTION</label><input id="upTopic" placeholder="e.g. Cells and classification"></div>
+     </div>
+     <div class="field" style="margin-top:11px"><label>PDF FILE (EXAM, NOTES OR RESOURCE)</label><input id="upFile" type="file" accept="application/pdf,.pdf" required></div>
+     <div class="small muted">The site creates a separate preview PDF containing only pages 1 and 2. The complete original is kept in protected storage for you to send after arranging payment on WhatsApp. PDF limit: 20 MB.</div>
+     <button class="primary" style="width:100%;margin-top:14px" type="submit">Upload and publish resource</button>
+     <div id="uploadStatus" class="spinner"></div>
+    </form>
+    <hr class="hr"><h3>Your published resources</h3><div id="adminResources" class="muted small">Loading…</div>
+   </div>
+  </div>
+  <div class="panel">
+   <h3>Firebase setup checklist</h3>
+   <ol class="small">
+    <li>Use your existing Firebase project <b>kirwa-analytics</b>; do not create another project for this demo.</li>
+    <li>Enable <b>Authentication → Email/Password</b> and create your administrator account in Firebase Console.</li>
+    <li>Copy that account's UID. In Firestore, create collection <b>admins</b>, document ID = your exact UID, with fields <b>active: true</b> (boolean) and <b>role: "admin"</b>.</li>
+    <li>Enable Firestore and Firebase Storage. Publish the security rules supplied with this website before using real documents.</li>
+   </ol>
+   <div class="notice">Important: the website file alone cannot secure a cloud database. Apply the matching Firebase security rules before uploading real exams. A Firebase web config is public by design; security comes from Auth and server-enforced rules. To make access genuinely limited to one phone, add a trusted backend/device attestation; a browser-only phone check is not strong security.</div>
+  </div>
+ </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap">© <span id="year"></span> Kirwa CBE Learning Hub • Grades 10–12 • Kenya</div></footer>
+
+<div id="previewModal" class="hidden" style="position:fixed;inset:0;background:#071629e8;z-index:20;padding:14px;overflow:auto">
+ <div style="max-width:850px;margin:15px auto;background:#fff;border-radius:16px;padding:15px">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><div><b id="previewTitle">Resource preview</b><div class="small muted">Only the first two pages are available for preview.</div></div><button class="soft" onclick="closePreview()">Close</button></div>
+  <div class="previewbox" style="margin-top:12px"><iframe id="previewFrame" title="Two-page PDF preview"></iframe></div>
+  <div style="padding-top:13px"><div class="price" id="previewPrice"></div><p class="small muted">To request the complete resource, contact Kirwa on WhatsApp.</p><button class="primary" style="width:100%" id="whatsappButton">Chat with Kirwa to get this resource</button></div>
+ </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-storage-compat.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script>
+const firebaseConfig = {
+ apiKey: "AIzaSyDqmq_Aa4qNBJr4Pu8PygKMSnIj2niwwE",
+ authDomain: "kirwa-analytics.firebaseapp.com",
+ projectId: "kirwa-analytics",
+ storageBucket: "kirwa-analytics.firebasestorage.app",
+ messagingSenderId: "847586470977",
+ appId: "1:847586470977:web:13b8b8e2debfa1774f6ac0",
+ measurementId: "G-7FX12FBM7P"
+};
+const WHATSAPP_NUMBER = "254783269222";
+const SUBJECTS = ["Agriculture","Biology","Business Studies","Chemistry","Computer Studies","English","Geography","History and Citizenship","Kiswahili","Core Mathematics","Essential Mathematics","Physics","Physical Education","Christian Religious Education","Islamic Religious Education","Hindu Religious Education","Community Service Learning","Sports and Recreation","General Science","Literature in English","French","German","Arabic","Indigenous Languages","Other"];
+let app,auth,db,storage,currentUser=null,allResources=[],adminUnsub=null;
+const $=id=>document.getElementById(id);
+function showTab(tab){$('shopSection').classList.toggle('hidden',tab!=='shop');$('adminSection').classList.toggle('hidden',tab!=='admin');$('shopTab').classList.toggle('active',tab==='shop');$('adminTab').classList.toggle('active',tab==='admin');}
+function money(n){return Number(n||0)===0?'Free':'KSh '+Number(n).toLocaleString('en-KE')}
+function safe(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function setStatus(id,msg){$(id).textContent=msg;$(id).classList.add('show')}
+function clearStatus(id){$(id).textContent='';$(id).classList.remove('show')}
+function initFirebase(){
+ try{if(!firebase.apps.length)app=firebase.initializeApp(firebaseConfig);else app=firebase.app();auth=firebase.auth();db=firebase.firestore();storage=firebase.storage();
+  auth.onAuthStateChanged(async user=>{currentUser=user;if(user){const ok=await isAdmin(user.uid);if(ok){$('loginBox').classList.add('hidden');$('adminArea').classList.remove('hidden');$('adminIdentity').textContent=user.email||'';watchAdminResources()}else{await auth.signOut();$('loginBox').classList.remove('hidden');$('adminArea').classList.add('hidden');setStatus('loginStatus','This account is not approved as an administrator.')}}else{$('loginBox').classList.remove('hidden');$('adminArea').classList.add('hidden');if(adminUnsub){adminUnsub();adminUnsub=null}}});
+  db.collection('resources').where('published','==',true).onSnapshot(s=>{allResources=s.docs.map(d=>({id:d.id,...d.data()}));renderResources()},e=>{$('resultCount').textContent='Could not load resources. Check Firebase Firestore rules and connection.';console.error(e)});
+ }catch(e){$('resultCount').textContent='Firebase setup is incomplete: '+e.message}
+}
+async function isAdmin(uid){try{const d=await db.collection('admins').doc(uid).get();return d.exists&&d.data().active===true&&d.data().role==='admin'}catch(e){return false}}
+async function adminLogin(){clearStatus('loginStatus');try{await auth.signInWithEmailAndPassword($('adminEmail').value.trim(),$('adminPassword').value)}catch(e){setStatus('loginStatus',friendly(e))}}
+async function adminLogout(){if(auth)await auth.signOut()}
+function friendly(e){return e?.message?.replace('Firebase:','').replace(/\(auth\/.*\)\.?/,'').trim()||'Something went wrong. Please try again.'}
+function watchAdminResources(){if(adminUnsub)adminUnsub();adminUnsub=db.collection('resources').orderBy('createdAt','desc').onSnapshot(s=>{const rows=s.docs.map(d=>({id:d.id,...d.data()}));$('adminResources').innerHTML=rows.length?rows.map(r=>`<div class="resource-row"><div><strong>${safe(r.title)}</strong><small>${safe(r.grade)} • ${safe(r.subject)} • ${safe(r.term)} • ${safe(r.type)} • ${money(r.price)} • ${r.published?'Published':'Hidden'}</small></div><div class="rowbtn"><button class="soft" onclick="togglePublish('${r.id}',${!!r.published})">${r.published?'Hide':'Publish'}</button><button class="soft" onclick="getOriginal('${r.id}')">Get full PDF</button></div></div>`).join(''):'No uploads yet.'},e=>{$('adminResources').textContent='Could not load admin list: '+friendly(e)})}
+async function togglePublish(id,published){try{await db.collection('resources').doc(id).update({published:!published})}catch(e){alert(friendly(e))}}
+async function getOriginal(id){try{const d=await db.collection('resources').doc(id).get();const url=await storage.ref(d.data().fullPath).getDownloadURL();window.open(url,'_blank','noopener')}catch(e){alert('Could not retrieve original PDF: '+friendly(e))}}
+function fillSubjects(){const opts='<option value="">All subjects</option>'+SUBJECTS.map(s=>`<option>${safe(s)}</option>`).join('');$('subjectFilter').innerHTML=opts}
+function renderResources(){const grade=$('gradeFilter').value,subject=$('subjectFilter').value,term=$('termFilter').value,type=$('typeFilter').value;const items=allResources.filter(r=>(!grade||r.grade===grade)&&(!subject||r.subject===subject)&&(!term||r.term===term)&&(!type||r.type===type));$('resultCount').textContent=items.length+' resource'+(items.length===1?'':'s')+' found';$('resourceCards').innerHTML=items.map(r=>`<article class="card"><div class="cardtop"><span class="tag">${safe(r.grade)} • ${safe(r.term)}</span><h3>${safe(r.title)}</h3><div class="meta"><span>${safe(r.subject)}</span><span>•</span><span>${safe(r.type)}</span></div></div><div class="cardbody"><div class="muted small">${safe(r.topic||'Senior School learning resource')}</div><div class="price">${money(r.price)}</div><div class="small muted">Preview: first 2 pages</div><div class="actions"><button class="primary" onclick="openPreview('${r.id}')">Preview resource</button></div></div></article>`).join('');$('emptyState').classList.toggle('hidden',items.length>0)}
+async function openPreview(id){const r=allResources.find(x=>x.id===id);if(!r)return;try{const url=await storage.ref(r.previewPath).getDownloadURL();$('previewTitle').textContent=r.title;$('previewPrice').textContent=money(r.price);$('previewFrame').src=url+'#toolbar=0&navpanes=0';const msg=`Hello Kirwa, I would like to get the complete resource: ${r.title} (${r.grade}, ${r.subject}, ${r.term}). Listed price: ${money(r.price)}. Please guide me on how to get it.`;$('whatsappButton').onclick=()=>window.open('https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(msg),'_blank','noopener');$('previewModal').classList.remove('hidden')}catch(e){alert('Preview is not available yet. Please contact Kirwa.');console.error(e)}}
+function closePreview(){$('previewModal').classList.add('hidden');$('previewFrame').src='about:blank'}
+async function uploadResource(ev){ev.preventDefault();clearStatus('uploadStatus');if(!currentUser||!(await isAdmin(currentUser.uid))){setStatus('uploadStatus','Administrator approval is required.');return}
+ const file=$('upFile').files[0];if(!file){setStatus('uploadStatus','Choose a PDF file.');return}if(file.type!=='application/pdf'&&!file.name.toLowerCase().endsWith('.pdf')){setStatus('uploadStatus','Please upload a PDF file.');return}if(file.size>20*1024*1024){setStatus('uploadStatus','File is larger than 20 MB.');return}
+ try{setStatus('uploadStatus','Preparing the first-two-page preview…');const bytes=await file.arrayBuffer();const src=await PDFLib.PDFDocument.load(bytes);const count=Math.min(2,src.getPageCount());if(count<1)throw new Error('The PDF has no pages.');const preview=await PDFLib.PDFDocument.create();const copied=await preview.copyPages(src,Array.from({length:count},(_,i)=>i));copied.forEach(p=>preview.addPage(p));const previewBytes=await preview.save();
+  const ref=db.collection('resources').doc();const base='resources/'+ref.id;const fullPath=base+'/original.pdf',previewPath=base+'/preview.pdf';
+  setStatus('uploadStatus','Uploading protected original and public two-page preview…');
+  await storage.ref(fullPath).put(file,{contentType:'application/pdf'});await storage.ref(previewPath).put(new Blob([previewBytes],{type:'application/pdf'}),{contentType:'application/pdf'});
+  await ref.set({title:$('upTitle').value.trim(),grade:$('upGrade').value,subject:$('upSubject').value.trim(),term:$('upTerm').value,type:$('upType').value,topic:$('upTopic').value.trim(),price:Number($('upPrice').value||0),pageCount:src.getPageCount(),previewPages:count,fullPath,previewPath,published:true,createdAt:firebase.firestore.FieldValue.serverTimestamp(),createdBy:currentUser.uid});
+  $('uploadForm').reset();$('upPrice').value='0';setStatus('uploadStatus','Upload successful. Students can now see the resource and preview its first two pages.');setTimeout(()=>clearStatus('uploadStatus'),7000);
+ }catch(e){console.error(e);setStatus('uploadStatus','Upload failed: '+friendly(e)+'. Check that Firebase Storage is enabled and the security rules are installed.')}
+}
+['gradeFilter','subjectFilter','termFilter','typeFilter'].forEach(id=>$(id).addEventListener('change',renderResources));
+$('uploadForm').addEventListener('submit',uploadResource);$('year').textContent=new Date().getFullYear();fillSubjects();initFirebase();
+</script>
+</body></html>
